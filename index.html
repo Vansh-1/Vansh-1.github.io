@@ -75,17 +75,21 @@ h1 { max-width: 15ch; font-size: clamp(3.25rem, 6.2vw, 6.6rem); line-height: .99
 .availability { display: flex; align-items: center; gap: .55rem; margin-top: 2.8rem; color: #77796f; font-size: .82rem; }
 .availability-mark { color: #80aa3e; font-size: 1.05rem; }
 .hero-art { position: relative; min-height: 31rem; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; padding: 1.35rem; background: var(--night); color: #f3f1e9; border-radius: 1.3rem; isolation: isolate; }
-.hero-art::before { content: ""; position: absolute; z-index: -1; width: 23rem; height: 23rem; top: 16%; left: 14%; border-radius: 50%; background: radial-gradient(circle, rgb(198 243 107 / 18%), rgb(198 243 107 / 4%) 55%, transparent 72%); }
 .art-top,.art-bottom { display: flex; justify-content: space-between; gap: .75rem; color: #9da093; font-size: .64rem; }
 .art-live { display: flex; align-items: center; gap: .45rem; color: var(--lime); }
-.art-live i { display: block; width: .4rem; height: .4rem; background: var(--lime); border-radius: 50%; }
-.art-orbit { position: relative; width: min(100%, 26rem); aspect-ratio: 1; margin: 0 auto; }
-.orbit { position: absolute; inset: 10%; border: 1px solid rgb(243 241 233 / 13%); border-radius: 50%; }
-.orbit-two { inset: 23%; border-color: rgb(198 243 107 / 24%); }
-.orbit-core { position: absolute; inset: 34%; display: grid; place-content: center; text-align: center; background: var(--lime); color: var(--ink); border-radius: 50%; font: 600 clamp(2.5rem, 5vw, 4.5rem)/1 var(--display); letter-spacing: -.09em; box-shadow: 0 0 5rem rgb(198 243 107 / 20%); }
-.orbit-core span { color: #658a2f; }
-.orbit-label { position: absolute; display: grid; place-items: center; padding: .46rem .72rem; border: 1px solid rgb(243 241 233 / 22%); border-radius: 999px; background: #20231b; color: #e2e5d8; font: 500 .6rem var(--mono); letter-spacing: .1em; }
-.label-one { top: 15%; left: 12%; }.label-two { top: 31%; right: 5%; }.label-three { bottom: 16%; left: 24%; }
+.art-live i,.deploy-state i { display: block; width: .4rem; height: .4rem; background: var(--lime); border-radius: 50%; }
+.editor-card { width: min(100%, 26rem); padding: 1rem 1.15rem 1.1rem; background: #1d2019; border: 1px solid #383b32; border-radius: .7rem; box-shadow: 0 1.2rem 2.5rem rgb(0 0 0 / 16%); }
+.editor-toolbar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 2.2rem; border-bottom: 1px solid #35382f; color: #aaaD9f; }
+.editor-dots { display: flex; gap: .32rem; }.editor-dots i { width: .4rem; height: .4rem; border-radius: 50%; background: #62665a; }.editor-dots i:first-child { background: #c6f36b; }
+.editor-filename { padding: .35rem .65rem; background: #292d24; border-radius: .35rem .35rem 0 0; color: #d3d6ca; font: .62rem var(--mono); }
+.editor-menu { justify-self: end; font: 1rem var(--mono); letter-spacing: .05em; }
+.editor-code { display: grid; gap: .95rem; padding: 1.5rem .25rem 1.65rem; color: #e4e5dc; font: .76rem/1.5 var(--mono); }
+.editor-code p { white-space: nowrap; }.code-number { display: inline-block; width: 2.1rem; color: #72766a; }.code-keyword { color: #c6f36b; }.code-string { color: #d3b779; }
+.editor-deploy { display: flex; align-items: center; gap: .7rem; padding: .8rem .85rem; background: #292d24; border: 1px solid #3e4632; border-radius: .45rem; }
+.deploy-check { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; flex: none; background: var(--lime); color: var(--ink); border-radius: 50%; font: 700 .75rem var(--text); }
+.editor-deploy strong,.editor-deploy small { display: block; }.editor-deploy strong { color: #e5e8dd; font: 500 .68rem var(--text); }.editor-deploy small { margin-top: .12rem; color: #969a8c; font: .58rem var(--mono); }
+.deploy-state { display: flex; align-items: center; gap: .38rem; margin-left: auto; color: var(--lime); font: .52rem var(--mono); letter-spacing: .06em; }
+.editor-flow { display: flex; justify-content: space-between; align-items: center; gap: .35rem; padding: 1.1rem .2rem 0; color: #aeb2a3; font: .52rem var(--mono); letter-spacing: .04em; }.editor-flow b { color: #6e8b42; font-weight: 400; }
 .art-bottom { font-size: .62rem; }
 
 /* Marquee */
