@@ -172,7 +172,7 @@ h1 { max-width: 15ch; font-size: clamp(3.25rem, 6.2vw, 6.6rem); line-height: .99
 @media (max-width: 680px) {
   :root { --gutter: 1.25rem; }
   .bar-inner { min-height: 4.2rem; gap: .7rem; }.mark { font-size: .9rem; }.bar nav { gap: .55rem .95rem; }.bar nav a { font-size: .72rem; }.bar nav a:nth-child(2),.bar nav a:nth-child(3) { display: none; }.bar nav .nav-contact { padding: .48rem .7rem; }
-  .hero { grid-template-columns: 1fr; gap: 2.7rem; padding-block: 5rem 4rem; }.hero h1 { font-size: clamp(3.4rem,13.2vw,5.5rem); }.hero-art { min-height: 22rem; }.art-orbit { max-width: 21rem; }.orbit-core { font-size: 3.3rem; }
+  .hero { grid-template-columns: 1fr; gap: 2.7rem; padding-block: 5rem 4rem; }.hero h1 { font-size: clamp(3.4rem,13.2vw,5.5rem); }.hero-art { min-height: 22rem; }.editor-card { padding: .9rem 1rem 1rem; }.editor-code { gap: .75rem; font-size: .67rem; }
   .section-head { align-items: start; flex-direction: column; gap: .9rem; margin-bottom: 2rem; }.section-head h2 { font-size: clamp(2.8rem,11vw,4rem); }.section-note br { display: none; }
   .projects { grid-template-columns: 1fr; gap: 2rem; }.project-featured { grid-column: auto; grid-template-columns: 1fr; gap: 0; padding-bottom: 2rem; }.project-featured .project-art { min-height: 19rem; }.poetry-window { min-height: 15rem; }.project-art { min-height: 17rem; }.project-featured .project-info { padding-top: 1.25rem; }.project-featured .project-open { top: 1.25rem; }.manual { align-items: flex-start; flex-wrap: wrap; }.manual > div { flex: 1 1 calc(100% - 5rem); }.manual .tags { width: 100%; margin-left: 4.1rem; }
   .role { grid-template-columns: 1fr; gap: .45rem; padding-block: 1.5rem; }.role-content ul { grid-template-columns: 1fr; gap: .4rem; }.role-content h3 { font-size: 1.4rem; }
@@ -210,7 +210,16 @@ h1 { max-width: 15ch; font-size: clamp(3.25rem, 6.2vw, 6.6rem); line-height: .99
       </div>
       <aside class="hero-art" aria-label="Developer profile card">
         <div class="art-top"><span>VC / 2026</span><span class="art-live"><i></i> AVAILABLE FOR WORK</span></div>
-        <div class="art-orbit" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit-core">vc<span>.</span></span><span class="orbit-label label-one">DESIGN</span><span class="orbit-label label-two">BUILD</span><span class="orbit-label label-three">SHIP</span></div>
+        <div class="editor-card" aria-hidden="true">
+          <div class="editor-toolbar"><span class="editor-dots"><i></i><i></i><i></i></span><span class="editor-filename">portfolio.ts</span><span class="editor-menu">···</span></div>
+          <div class="editor-code">
+            <p><span class="code-number">01</span><span class="code-keyword">const</span> idea = <span class="code-string">"yours"</span>;</p>
+            <p><span class="code-number">02</span><span class="code-keyword">const</span> product = build(idea);</p>
+            <p><span class="code-number">03</span><span class="code-keyword">await</span> ship(product);</p>
+          </div>
+          <div class="editor-deploy"><span class="deploy-check">✓</span><span><strong>Live on the web</strong><small>from idea to launch</small></span><span class="deploy-state"><i></i> READY</span></div>
+          <div class="editor-flow"><span>INTERFACE</span><b>→</b><span>API</span><b>→</b><span>DATA</span></div>
+        </div>
         <div class="art-bottom"><span>Curious by default.</span><span>↗ 21.17° N, 72.83° E</span></div>
       </aside>
     </section>
