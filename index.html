@@ -3,91 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d1117">
-  <meta name="description" content="Vansh Cheulkar — Full stack developer. Terminal-based portfolio built with TypeScript, React, Node.js, Playwright, Supabase.">
-  <title>Vansh Cheulkar — Full stack developer</title>
-
-  <!-- Open Graph / Social -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://github.com/Vansh-1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Vansh Cheulkar is a full stack developer building thoughtful web products with TypeScript, React, Node.js and MongoDB.">
   <meta property="og:title" content="Vansh Cheulkar — Full stack developer">
-  <meta property="og:description" content="Terminal-based portfolio — full stack developer building web products from database to deploy.">
-  <meta property="og:image" content="https://github.com/Vansh-1.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:creator" content="@Vansh-1">
-
-  <!-- Google Analytics placeholder — replace GA_MEASUREMENT_ID with your ID -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'GA_MEASUREMENT_ID');
-  </script>
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1117'/%3E%3Ctext x='16' y='22' font-size='18' font-family='monospace' font-weight='700' text-anchor='middle' fill='%2358a6ff'%3E%3E_%3C/text%3E%3C/svg%3E">
-  <link rel="manifest" href="manifest.json">
+  <meta property="og:description" content="I build the things behind the screen — and the screens themselves.">
+  <meta property="og:type" content="website">
+  <title>Vansh Cheulkar — Full stack developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23c6f36b'/%3E%3Ctext x='32' y='45' font-size='42' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2311120f'%3EV%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="terminal" id="terminal">
-    <header class="terminal-header">
-      <div class="window-controls">
-        <span class="control close" aria-label="Close"></span>
-        <span class="control minimize" aria-label="Minimize"></span>
-        <span class="control maximize" aria-label="Maximize"></span>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="mark" href="#top" aria-label="Vansh Cheulkar, home"><span class="mark-icon">V</span><span>vansh<span class="mark-period">.</span></span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Full stack developer <span class="eyebrow-sep">/</span> Surat, India</p>
+        <h1 id="headline">I build the things<br>behind the screen<span class="hero-period">.</span></h1>
+        <p class="lead">And the screens themselves. I’m Vansh — a developer who likes turning messy ideas into useful, well-made web products, from the first database table to the final deploy.</p>
+        <div class="actions">
+          <a class="btn" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:vanshcheulkar5670@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="availability"><span class="availability-mark" aria-hidden="true">✳</span> Open to internships, full-time roles &amp; freelance projects</p>
       </div>
-      <div class="terminal-title">
-        <span class="title-icon">⬢</span>
-        <span class="title-text">vansh@portfolio</span>
-        <span class="title-path">:~</span>
+      <aside class="hero-art" aria-label="Developer profile card">
+        <div class="art-top"><span>VC / 2026</span><span class="art-live"><i></i> AVAILABLE FOR WORK</span></div>
+        <div class="art-orbit" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit-core">vc<span>.</span></span><span class="orbit-label label-one">DESIGN</span><span class="orbit-label label-two">BUILD</span><span class="orbit-label label-three">SHIP</span></div>
+        <div class="art-bottom"><span>Curious by default.</span><span>↗ 21.17° N, 72.83° E</span></div>
+      </aside>
+    </section>
+
+    <div class="ticker" aria-label="What I work with">
+      <div class="ticker-track"><span>THOUGHTFUL INTERFACES</span><b>✳</b><span>ROBUST BACKENDS</span><b>✳</b><span>REAL-WORLD PRODUCTS</span><b>✳</b><span>THOUGHTFUL INTERFACES</span><b>✳</b><span>ROBUST BACKENDS</span><b>✳</b><span>REAL-WORLD PRODUCTS</span><b>✳</b></div>
+    </div>
+
+    <section class="section wrap" id="work" aria-labelledby="work-h">
+      <div class="section-head"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-h">Made with intent<span class="hero-period">.</span></h2></div><p class="section-note">A few things I’ve taken from an idea<br>to something people can use.</p></div>
+      <div class="projects">
+        <a class="project project-featured" href="https://shayrana-shayri.vercel.app" target="_blank" rel="noopener noreferrer">
+          <div class="project-art poetry-art" aria-hidden="true"><span class="art-index">01 — LIVE PRODUCT</span><div class="poetry-window"><span class="window-dots">● ● ●</span><span class="poetry-word">शायरी</span><span class="poetry-caption">words that find you</span><span class="poetry-line"></span><span class="poetry-line short"></span><span class="poetry-by">A space for every feeling.</span></div><span class="art-arrow">↗</span></div>
+          <div class="project-info"><div><p class="project-type">01 / FULL STACK · LIVE</p><h3>Shayrana</h3></div><span class="project-open" aria-hidden="true">↗</span><p class="project-desc">A home for poetry, built end to end — thoughtful reading experience, TypeScript backend and a MongoDB data model designed by me.</p><ul class="tags"><li>TypeScript</li><li>MongoDB</li><li>Vercel</li></ul></div>
+        </a>
+        <a class="project" href="https://qa-tester.onrender.com/" target="_blank" rel="noopener noreferrer">
+          <div class="project-art office-art" aria-hidden="true"><span class="art-index">02 — QA AUTOMATION</span><div class="office-window"><div class="office-sidebar"><b>▣</b><i></i><i></i></div><div class="office-main"><span class="office-kicker">TESTS / SUITES</span><b>Playwright Runner</b><div class="office-stats"><span>Passed<strong>142</strong></span><span>Failed<strong>3</strong></span></div><div class="office-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="art-arrow">↗</span></div>
+          <div class="project-info"><div><p class="project-type">02 / TESTING · AUTOMATION</p><h3>QA Tester</h3></div><span class="project-open" aria-hidden="true">↗</span><p class="project-desc">A full-stack QA testing application with Playwright-based test automation, allowing users to manage test cases, run automated browser tests, and view detailed reports. Built with Node.js and Supabase.</p><ul class="tags"><li>Playwright</li><li>Node.js</li><li>Supabase</li></ul></div>
+        </a>
+        <a class="project" href="https://office-management992.site.je/?i=2" target="_blank" rel="noopener noreferrer">
+          <div class="project-art office-art" aria-hidden="true"><span class="art-index">03 — INTERNAL TOOL</span><div class="office-window"><div class="office-sidebar"><b>◈</b><i></i><i></i><i></i></div><div class="office-main"><span class="office-kicker">PEOPLE / OVERVIEW</span><b>Team dashboard</b><div class="office-stats"><span>Present<strong>24</strong></span><span>On leave<strong>03</strong></span></div><div class="office-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="art-arrow">↗</span></div>
+          <div class="project-info"><div><p class="project-type">03 / BUSINESS OPERATIONS</p><h3>Office management</h3></div><span class="project-open" aria-hidden="true">↗</span><p class="project-desc">One place for attendance, leave approvals, salaries and payslips — reducing the busywork behind a well-run team.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>Workflow design</li></ul></div>
+        </a>
+        <a class="project" href="https://sakshamgupta2003.wixsite.com/towntrek" target="_blank" rel="noopener noreferrer">
+          <div class="project-art town-art" aria-hidden="true"><span class="art-index">03 — WEB EXPERIENCE</span><div class="town-sign"><span>FIND YOUR</span><b>next<br>somewhere<span>.</span></b><i>TownTrek — go a little further</i><em>EXPLORE ↗</em></div><span class="art-arrow">↗</span></div>
+          <div class="project-info"><div><p class="project-type">03 / WEB EXPERIENCE</p><h3>TownTrek</h3></div><span class="project-open" aria-hidden="true">↗</span><p class="project-desc">A travel-focused Wix website, with structured content and a clear browsing experience that makes exploring feel effortless.</p><ul class="tags"><li>Wix</li><li>Content structure</li><li>Web design</li></ul></div>
+        </a>
       </div>
-    </header>
+      <article class="manual"><span class="manual-icon" aria-hidden="true">↗</span><div><p class="project-type">04 / DOCUMENTATION</p><h3>Jira × GitLab CI/CD integration manual</h3><p>A step-by-step guide to connecting project tracking with delivery pipelines.</p></div><ul class="tags"><li>Jira</li><li>GitLab CI/CD</li></ul></article>
+    </section>
 
-    <main class="terminal-body" id="terminalBody" role="log" aria-live="polite" aria-atomic="false">
-      <div class="boot-sequence" id="bootSequence" aria-hidden="true">
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Initializing portfolio system...</div>
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Loading git history...</div>
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Mounting project filesystem...</div>
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Starting SSH agent...</div>
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Checking CI/CD pipeline...</div>
-        <div class="boot-line"><span class="boot-prefix">[OK]</span> Verifying deploy keys...</div>
-        <div class="boot-line success"><span class="boot-prefix">[DONE]</span> System ready. Type <span class="cmd-hint">help</span> for commands.</div>
+    <section class="section section-dark" id="experience" aria-labelledby="exp-h">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">02 / EXPERIENCE</p><h2 id="exp-h">Learn by doing<span class="hero-period">.</span></h2></div><p class="section-note">Different teams, different problems.<br>Always something new to untangle.</p></div>
+        <div class="timeline">
+          <article class="role"><div class="role-date">JUL 2026 — NOW</div><div class="role-content"><p class="role-company">HV Group of Companies <span>· Official Apple distributor</span></p><h3>E-commerce Executive</h3><ul><li>Partner with development teams on UI/UX improvements and product testing.</li><li>Own catalogue accuracy and technical specs across eight smartphone brands.</li><li>Track order-acceptance SLAs and the 48-hour auto-blocking policy with sales and operations.</li><li>Analyze inventory patterns across roughly 30k iPhone 15 units to help balance supply and demand.</li><li>Prepare P&amp;L, budget, risk and stock/sales reports in Excel for the MD.</li></ul></div></article>
+          <article class="role"><div class="role-date">OCT 2024 — JAN 2025</div><div class="role-content"><p class="role-company">Blue Data Consulting</p><h3>Project Management Intern</h3><ul><li>Tracked Jira milestones and improved documentation and dev-ops handoffs.</li><li>Coordinated dates and delivery across a 5–6 person team through Agile sprints.</li></ul></div></article>
+          <article class="role"><div class="role-date">SEP 2023 — JAN 2024</div><div class="role-content"><p class="role-company">Foruppo</p><h3>Project Management Intern</h3><ul><li>Supported Agile and Waterfall work, risk tracking, team meetings, screening and sourcing.</li></ul></div></article>
+        </div>
       </div>
+    </section>
 
-      <div class="output" id="output" hidden></div>
-    </main>
+    <section class="section wrap about-section" id="about" aria-labelledby="about-h">
+      <div class="section-head"><div><p class="eyebrow">03 / A LITTLE ABOUT ME</p><h2 id="about-h">Full stack.<br>Full of questions<span class="hero-period">.</span></h2></div><div class="about-copy"><p>I’m a BCA graduate from Surat who enjoys understanding how the whole product fits together — how the data is shaped, how the interface feels, and what happens after launch.</p><p>My day-to-day toolkit spans JavaScript, TypeScript, React, Node.js, Express, NestJS, MongoDB and MySQL. I’m also comfortable with PHP, REST APIs, Git, Postman and Vercel.</p><p>AI tools are part of how I build: I use them to explore ideas, debug faster and learn new approaches, while staying responsible for the decisions and the code I ship.</p><a class="resume-link" href="Vansh_Cheulkar_Resume.pdf">More on my resume <span aria-hidden="true">↗</span></a></div></div>
+      <div class="toolkit"><span class="eyebrow">THE TOOLKIT</span><div class="toolkit-list"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>NestJS</span><span>MongoDB</span><span>MySQL</span><span>PHP</span><span>Git</span><span>Vercel</span><span>Jira</span><span>Postman</span></div></div>
+      <div class="education"><div class="eyebrow">EDUCATION</div><div><h3>Bachelor of Computer Applications</h3><p>C. K. Pithawala College of Engineering and Technology, Surat</p></div><span class="education-date">2023 — 2026</span></div>
+    </section>
 
-    <footer class="terminal-footer">
-      <form class="prompt-line" id="promptForm">
-        <span class="prompt" id="prompt">vansh@portfolio:~$</span>
-        <input type="text" class="cmd-input" id="cmdInput" autocomplete="off" spellcheck="false" aria-label="Terminal command input" autofocus>
-        <span class="cursor" id="cursor" aria-hidden="true">█</span>
-      </form>
-      <div class="status-bar">
-        <span class="status-item"><span class="status-dot" id="statusDot"></span> <span id="statusText">READY</span></span>
-        <span class="status-divider">|</span>
-        <span class="status-item" id="gitBranch">main</span>
-        <span class="status-divider">|</span>
-        <span class="status-item" id="lastCommit">v1.2.0</span>
-        <span class="status-divider">|</span>
-        <span class="status-item" id="timeDisplay">00:00:00</span>
-      </div>
-    </footer>
-  </div>
-
-  <div class="command-palette" id="commandPalette" role="dialog" aria-label="Command palette" hidden>
-    <div class="palette-header">COMMANDS</div>
-    <div class="palette-list" id="paletteList"></div>
-    <div class="palette-footer">↑↓ navigate · Enter select · Esc close</div>
-  </div>
-
+    <section class="contact-section" id="contact" aria-labelledby="contact-h"><div class="wrap contact-inner"><p class="eyebrow">04 / YOUR TURN</p><h2 id="contact-h">Have a good one<br>in mind<span class="hero-period">?</span></h2><p class="contact-copy">I’m open to interesting teams, thoughtful products and good conversations. Tell me what you’re working on.</p><a class="contact-cta" href="mailto:vanshcheulkar5670@gmail.com">vanshcheulkar5670@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-bottom"><div class="socials"><a href="https://github.com/Vansh-1" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/vansh-cheulkar" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="tel:+918490802006">+91 84908 02006</a></div><button class="copy" type="button" data-copy="vanshcheulkar5670@gmail.com">Copy email</button><span class="copy-status" role="status" aria-live="polite"></span></div></div></section>
+  </main>
+  <footer class="foot"><div class="wrap"><a class="mark" href="#top"><span class="mark-icon">V</span><span>vansh<span class="mark-period">.</span></span></a><p>Designed &amp; built with care by Vansh Cheulkar <span>© 2026</span></p><a href="#top" class="back-top">Back to top ↑</a></div></footer>
   <script src="script.js"></script>
-  <script src="sw.js"></script>
 </body>
 </html>
