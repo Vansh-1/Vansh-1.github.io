@@ -47,17 +47,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // Focus input anywhere clicked
   document.addEventListener('click', () => cmdInput.focus());
 
-  // Input Handling
-  cmdInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      const inputVal = cmdInput.value.trim().toLowerCase();
-      cmdInput.value = '';
-      if (!inputVal) return;
+  // Input Handling via Form Submit (Fixes Enter Key Issue)
+  const promptForm = document.getElementById('promptForm');
 
-      printLine(`vansh@portfolio:~$ ${inputVal}`, 'cmd-history');
-      processCommand(inputVal);
-      terminalBody.scrollTop = terminalBody.scrollHeight;
-    }
+  promptForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const inputVal = cmdInput.value.trim().toLowerCase();
+    cmdInput.value = '';
+    if (!inputVal) return;
+
+    printLine(`vansh@portfolio:~$ ${inputVal}`, 'cmd-history');
+    processCommand(inputVal);
+    terminalBody.scrollTop = terminalBody.scrollHeight;
   });
 
   function processCommand(cmd) {
